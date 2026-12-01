@@ -6,6 +6,11 @@
 *.exe
 *.o
 *.so
+bin/
+obj/
+
+# IDE settings #
+.idea/
 
 # Packages #
 ############
